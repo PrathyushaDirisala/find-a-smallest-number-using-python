@@ -4,8 +4,8 @@ def SmallestElement(arr, n):
     if arr[i] < min:
       min = arr[i]
   return min
-if "__name__ == __main__":
+if __name__ == "__main__":
   arr1 = [3, 6, 9, 1, 5, 0]
   n=len(arr1)
-  min=SmallestElement(arr1)
+  min=SmallestElement(arr1, n)
   print(f"the smallest number is : {min}")
